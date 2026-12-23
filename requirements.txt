@@ -4,3 +4,4 @@ edge-tts
 requests
 gradio_client
 pydantic
+imageio-ffmpeg
