@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+edge-tts
+requests
+gradio_client
+pydantic
